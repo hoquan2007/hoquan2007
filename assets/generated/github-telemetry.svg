@@ -76,11 +76,11 @@
   <text x="520" y="34" text-anchor="end" class="micro">top 6 · live</text>
   <g transform="translate(20 60)">
     <text x="0" y="0" class="bar-lbl">TypeScript</text><rect x="100" y="-12" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="-12" width="260" height="14" rx="2" fill="#22D3EE" opacity="0.9"><animate attributeName="width" values="0;260" dur="1.4s" begin="0.1s" fill="freeze"/></rect><text x="370" y="0" class="bar-val">16</text>
-<text x="0" y="26" class="bar-lbl">HTML</text><rect x="100" y="14" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="14" width="113" height="14" rx="2" fill="#A855F7" opacity="0.9"><animate attributeName="width" values="0;113" dur="1.4s" begin="0.2s" fill="freeze"/></rect><text x="370" y="26" class="bar-val">7</text>
+<text x="0" y="26" class="bar-lbl">HTML</text><rect x="100" y="14" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="14" width="130" height="14" rx="2" fill="#A855F7" opacity="0.9"><animate attributeName="width" values="0;130" dur="1.4s" begin="0.2s" fill="freeze"/></rect><text x="370" y="26" class="bar-val">8</text>
 <text x="0" y="52" class="bar-lbl">JavaScript</text><rect x="100" y="40" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="40" width="65" height="14" rx="2" fill="#7C3AED" opacity="0.9"><animate attributeName="width" values="0;65" dur="1.4s" begin="0.30000000000000004s" fill="freeze"/></rect><text x="370" y="52" class="bar-val">4</text>
-<text x="0" y="78" class="bar-lbl">Python</text><rect x="100" y="66" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="66" width="32" height="14" rx="2" fill="#3B82F6" opacity="0.9"><animate attributeName="width" values="0;32" dur="1.4s" begin="0.4s" fill="freeze"/></rect><text x="370" y="78" class="bar-val">2</text>
-<text x="0" y="104" class="bar-lbl">C</text><rect x="100" y="92" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="92" width="32" height="14" rx="2" fill="#F8FAFC" opacity="0.9"><animate attributeName="width" values="0;32" dur="1.4s" begin="0.5s" fill="freeze"/></rect><text x="370" y="104" class="bar-val">2</text>
-<text x="0" y="130" class="bar-lbl">C++</text><rect x="100" y="118" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="118" width="32" height="14" rx="2" fill="#22D3EE" opacity="0.9"><animate attributeName="width" values="0;32" dur="1.4s" begin="0.6s" fill="freeze"/></rect><text x="370" y="130" class="bar-val">2</text>
+<text x="0" y="78" class="bar-lbl">C</text><rect x="100" y="66" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="66" width="32" height="14" rx="2" fill="#3B82F6" opacity="0.9"><animate attributeName="width" values="0;32" dur="1.4s" begin="0.4s" fill="freeze"/></rect><text x="370" y="78" class="bar-val">2</text>
+<text x="0" y="104" class="bar-lbl">C++</text><rect x="100" y="92" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="92" width="32" height="14" rx="2" fill="#F8FAFC" opacity="0.9"><animate attributeName="width" values="0;32" dur="1.4s" begin="0.5s" fill="freeze"/></rect><text x="370" y="104" class="bar-val">2</text>
+<text x="0" y="130" class="bar-lbl">Rust</text><rect x="100" y="118" width="260" height="14" rx="2" fill="#0B1224"/><rect x="100" y="118" width="16" height="14" rx="2" fill="#22D3EE" opacity="0.9"><animate attributeName="width" values="0;16" dur="1.4s" begin="0.6s" fill="freeze"/></rect><text x="370" y="130" class="bar-val">1</text>
   </g>
 </g>
 <g transform="translate(620 270)">
@@ -89,17 +89,17 @@
   <text x="520" y="34" text-anchor="end" class="micro">repo updates / month</text>
   <g transform="translate(20 70)">
     <line x1="0" y1="60" x2="500" y2="60" stroke="#1E293B"/>
-    <path d="M0.0,60.0 L45.5,60.0 L90.9,47.1 L136.4,60.0 L181.8,55.7 L227.3,60.0 L272.7,30.0 L318.2,38.6 L363.6,34.3 L409.1,21.4 L454.5,0.0 L500.0,60.0" fill="none" stroke="#22D3EE" stroke-width="1.6">
+    <path d="M0.0,60.0 L45.5,60.0 L90.9,46.2 L136.4,60.0 L181.8,55.4 L227.3,60.0 L272.7,27.7 L318.2,36.9 L363.6,32.3 L409.1,18.5 L454.5,0.0 L500.0,55.4" fill="none" stroke="#22D3EE" stroke-width="1.6">
       <animate attributeName="stroke-dasharray" values="0,1000;1000,0" dur="2s" fill="freeze"/>
     </path>
-    <path d="M0.0,60.0 L45.5,60.0 L90.9,47.1 L136.4,60.0 L181.8,55.7 L227.3,60.0 L272.7,30.0 L318.2,38.6 L363.6,34.3 L409.1,21.4 L454.5,0.0 L500.0,60.0 L 500 60 L 0 60 Z" fill="#22D3EE" opacity="0.12">
+    <path d="M0.0,60.0 L45.5,60.0 L90.9,46.2 L136.4,60.0 L181.8,55.4 L227.3,60.0 L272.7,27.7 L318.2,36.9 L363.6,32.3 L409.1,18.5 L454.5,0.0 L500.0,55.4 L 500 60 L 0 60 Z" fill="#22D3EE" opacity="0.12">
       <animate attributeName="opacity" values="0;0.12" dur="2s" fill="freeze"/>
     </path>
   </g>
   <g transform="translate(20 160)">
     <text class="micro" y="0">JAN</text>
     <text class="micro" x="500" y="0" text-anchor="end">NOW</text>
-    <text class="micro" y="40">PEAK · 14 UPDATES/MO</text>
+    <text class="micro" y="40">PEAK · 13 UPDATES/MO</text>
     <text class="micro" y="56">SAMPLE · 45 UPDATES · 12 MO</text>
     <text class="micro" y="72">SYNTHESIZED FROM updated_at</text>
     <text class="micro" y="88">SOURCE · github rest api</text>
